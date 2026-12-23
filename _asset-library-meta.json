@@ -1,0 +1,13 @@
+{
+  "api_versions": {
+    "v1": {
+      "url": "_v1/asset-index.json",
+      "hash": "SHA256:e4b74a4e300e78dd74e1bb1462a7ab05e026a412c4f65de865ac69f60e370578"
+    }
+  },
+  "name": "BlenderViz Library",
+  "contact": {
+    "name": "MirrorVisuals",
+    "url": "https://github.com/MirrorVisuals/BlenderViz"
+  }
+}

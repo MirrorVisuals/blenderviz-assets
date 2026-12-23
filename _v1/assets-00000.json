@@ -1,0 +1,773 @@
+{
+  "asset_count": 20,
+  "file_count": 20,
+  "assets": [
+    {
+      "name": "Cyclist",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/cyclist.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/cyclist_thumbnails/Collection/cyclist.webp",
+        "hash": "SHA256:696d1857ab3c639c3aa1f62d6af68af54fd4f1441f161f8a60079d5d0bda6eeb"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "cyclist",
+          "helmet"
+        ],
+        "author": "BlenderViz",
+        "description": "Rigged cyclist with a helmet. Walk, Stand and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Man Coat",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/man_coat.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/man_coat_thumbnails/Collection/man-coat.webp",
+        "hash": "SHA256:7cb0f910b9a4c912f96eba62679309657bff3eb2598c819b806575de65b47f4f"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "man"
+        ],
+        "author": "BlenderViz",
+        "description": "Rigged man in a coat. Walk, Stand and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Man Tee",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/man_tee.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/man_tee_thumbnails/Collection/man-tee.webp",
+        "hash": "SHA256:d289ee583f52e378210c16f44c7549bb402e830c263dfa1ef54c4a11fc5ef42f"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "man",
+          "summer"
+        ],
+        "author": "BlenderViz",
+        "description": "Rigged man in a T-shirt and shorts. Walk, Stand and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Woman Blazer",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/woman_blazer.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/woman_blazer_thumbnails/Collection/woman-blazer.webp",
+        "hash": "SHA256:1ee553d2b5ebe16d071e05f1dd415b24514ee3e17660824844d7c4631bd88bb1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "woman"
+        ],
+        "author": "BlenderViz",
+        "description": "Rigged woman in a blazer. Walk, Stand and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Woman Jumper",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/woman_jumper.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/woman_jumper_thumbnails/Collection/woman-jumper.webp",
+        "hash": "SHA256:dc40b4345604c54a68d5216f874fb56a330ffc7746096bcb31c19ea3d922b812"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "woman"
+        ],
+        "author": "BlenderViz",
+        "description": "Rigged woman in a jumper and jeans. Walk, Stand and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Litter Bin",
+      "id_type": "OBJECT",
+      "files": [
+        "street/litter_bin.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/litter_bin_thumbnails/Object/litter-bin.webp",
+        "hash": "SHA256:24aa00fd01edf07a3208c64cf48f2a9bcc21b75bd2b486cd0222891244ab8fd1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "bin"
+        ],
+        "author": "BlenderViz",
+        "description": "Street litter bin",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.44999998807907104,
+              0.44999998807907104,
+              1.065000057220459
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Platform Railing",
+      "id_type": "OBJECT",
+      "files": [
+        "street/platform_railing.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/platform_railing_thumbnails/Object/platform-railing.webp",
+        "hash": "SHA256:56b26657ffb6064edd1febe09e750995ccd5b75180953b53a26c09e423fb9814"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "railing"
+        ],
+        "author": "BlenderViz",
+        "description": "10 m railing for a platform",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              10.100000381469727,
+              0.04800000041723251,
+              1.1239999532699585
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bus Shelter",
+      "id_type": "OBJECT",
+      "files": [
+        "street/shelter_bus.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/shelter_bus_thumbnails/Object/bus-shelter.webp",
+        "hash": "SHA256:555a5c414725a4572e06f5b546277ddc622978b04303acdb0d944657824a53b4"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "bus stop",
+          "shelter"
+        ],
+        "author": "BlenderViz",
+        "description": "Bus shelter with a bench and a poster",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.71999979019165,
+              1.7692999839782715,
+              2.6649999618530273
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tram Shelter",
+      "id_type": "OBJECT",
+      "files": [
+        "street/shelter_tram.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/shelter_tram_thumbnails/Object/tram-shelter.webp",
+        "hash": "SHA256:2c6acc388f5154a34c204dcf54c689c5bf629deee606c0b99f39f3b09e75cb7a"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "tram stop",
+          "shelter"
+        ],
+        "author": "BlenderViz",
+        "description": "8 m tram shelter",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              8.319999694824219,
+              1.7692999839782715,
+              2.6649999618530273
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bus Stop Sign",
+      "id_type": "OBJECT",
+      "files": [
+        "street/sign_bus_stop.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/sign_bus_stop_thumbnails/Object/bus-stop-sign.webp",
+        "hash": "SHA256:532d3c32b961bb2c1082856d652607247ea83cbb4cc014726e990cac70b7a671"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "bus stop",
+          "sign"
+        ],
+        "author": "BlenderViz",
+        "description": "Bus stop sign with a timetable",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.23999999463558197,
+              0.7350000143051147,
+              3.068000078201294
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tram Stop Sign",
+      "id_type": "OBJECT",
+      "files": [
+        "street/sign_tram_stop.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/sign_tram_stop_thumbnails/Object/tram-stop-sign.webp",
+        "hash": "SHA256:2b2bc8b1fb0049bb3a1b89d6a532306d59b80753a05d50855560e009ad0afc57"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "tram stop",
+          "sign"
+        ],
+        "author": "BlenderViz",
+        "description": "Tram stop sign with a timetable",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.23999999463558197,
+              0.7350000143051147,
+              3.068000078201294
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Traffic Light Kerb",
+      "id_type": "OBJECT",
+      "files": [
+        "street/signal_kerb.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/signal_kerb_thumbnails/Object/traffic-light-kerb.webp",
+        "hash": "SHA256:25f383a99693608293f1a5ea20e3c7b09884d48848701805240a13a2cc0c10a1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003",
+        "tags": [
+          "signal",
+          "traffic light"
+        ],
+        "author": "BlenderViz",
+        "description": "Traffic light on a pole at the kerb",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.6215000152587891,
+              0.5040000081062317,
+              3.5799999237060547
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Traffic Light Overhung",
+      "id_type": "OBJECT",
+      "files": [
+        "street/signal_overhung.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/signal_overhung_thumbnails/Object/traffic-light-overhung.webp",
+        "hash": "SHA256:64f829f58f652f24a39ecb2f751e99cf5c8972aacbf55af58f2e06241b5981a8"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003",
+        "tags": [
+          "signal",
+          "traffic light"
+        ],
+        "author": "BlenderViz",
+        "description": "Traffic light with an arm over the road",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.78125,
+              5.825750350952148,
+              6.417479515075684
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pedestrian Light",
+      "id_type": "OBJECT",
+      "files": [
+        "street/signal_pedestrian.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/signal_pedestrian_thumbnails/Object/pedestrian-light.webp",
+        "hash": "SHA256:59a584535f7b5195fc445bd2f5fa411d2cf208c7ac342f5e1aa5a83896c78d76"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003",
+        "tags": [
+          "signal",
+          "pedestrian"
+        ],
+        "author": "BlenderViz",
+        "description": "Pedestrian light with the red and the green person",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.45000001788139343,
+              0.2549999952316284,
+              2.875
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Street Lamp",
+      "id_type": "OBJECT",
+      "files": [
+        "street/street_lamp.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/street_lamp_thumbnails/Object/street-lamp.webp",
+        "hash": "SHA256:b93444d7eee24c8c7b599a5d67604e91de3f49dd4707651b3c2365db0497f32c"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0005",
+        "tags": [
+          "lamp"
+        ],
+        "author": "BlenderViz",
+        "description": "8 m street lamp",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.3199999928474426,
+              3.31000018119812,
+              8.119999885559082
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ticket Machine",
+      "id_type": "OBJECT",
+      "files": [
+        "street/ticket_machine.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "street/ticket_machine_thumbnails/Object/ticket-machine.webp",
+        "hash": "SHA256:9da8a4e3a03240f92f11e3e170ad72a3347179a487a6ededa565054e22250281"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004",
+        "tags": [
+          "tickets"
+        ],
+        "author": "BlenderViz",
+        "description": "Ticket machine for a platform",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              0.6600000262260437,
+              0.41999998688697815,
+              1.7999999523162842
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Car Compact",
+      "id_type": "OBJECT",
+      "files": [
+        "vehicles/car_compact.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/car_compact_thumbnails/Object/car-compact.webp",
+        "hash": "SHA256:b4af30af8694590aa9fd95b12cd1c0ed9d6a5114f0bceba9735cebb91effd4f8"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car"
+        ],
+        "author": "BlenderViz",
+        "description": "Compact car, own design",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.35479736328125,
+              2.113497495651245,
+              1.4754014015197754
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Car Retro",
+      "id_type": "OBJECT",
+      "files": [
+        "vehicles/car_retro.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/car_retro_thumbnails/Object/car-retro.webp",
+        "hash": "SHA256:2121fe786d27a833cfc443c15bd9df6b13217fa628ccbb4b31908660d6e46e6a"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car"
+        ],
+        "author": "BlenderViz",
+        "description": "Small retro hatchback, own design",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              3.9264087677001953,
+              2.0134975910186768,
+              1.5064013004302979
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Car Sport",
+      "id_type": "OBJECT",
+      "files": [
+        "vehicles/car_sport_suv.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/car_sport_suv_thumbnails/Object/car-sport.webp",
+        "hash": "SHA256:e808155f83476d6dd51ed0c8c3a49c7efa9c8ed2a3ddb9ea9536ee3fa605ad7f"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "suv"
+        ],
+        "author": "BlenderViz",
+        "description": "Sport SUV, own design",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.690402507781982,
+              2.237497568130493,
+              1.6334115266799927
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "City Bus",
+      "id_type": "OBJECT",
+      "files": [
+        "vehicles/city_bus.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/city_bus_thumbnails/Object/city-bus.webp",
+        "hash": "SHA256:cf14699560e2c56a0eb34311d3fc6847a9336f2347b315ee48fc56ab3c7a83ea"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "bus"
+        ],
+        "author": "BlenderViz",
+        "description": "12 m low-floor city bus with an inside",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              12.180000305175781,
+              3.0799999237060547,
+              3.1679999828338623
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "people/cyclist.blend",
+      "size_in_bytes": 6686367,
+      "hash": "SHA256:bdb28cdd28d107da03c8bea921d04105d9cd684b45cfa6188dcb25d774132497",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/man_coat.blend",
+      "size_in_bytes": 6291456,
+      "hash": "SHA256:7f5fa7b8d4471a58553aacf563edf827335db9eb02657632ebf8c2691e61e2db",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/man_tee.blend",
+      "size_in_bytes": 6016181,
+      "hash": "SHA256:488192e2cccdb3561b8054705bb237ce85c0eb8008b98ae669b66606bbb26449",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/woman_blazer.blend",
+      "size_in_bytes": 6704494,
+      "hash": "SHA256:2895aa2441022189c758b2645c365af8dd7028f5d6b185aa7649eca8f2dd2bac",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/woman_jumper.blend",
+      "size_in_bytes": 6456488,
+      "hash": "SHA256:96a8cc90c375e5f2cab72926ff6e83cd57570dfd8a98fd5d4a5e0975754b1c96",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/litter_bin.blend",
+      "size_in_bytes": 136812,
+      "hash": "SHA256:5e1cbf7750f9829ba265e4ea5332d1caa6c81435e46dc1533bd00b55288909ea",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/platform_railing.blend",
+      "size_in_bytes": 135923,
+      "hash": "SHA256:6e68d94fa51b342ae97645a9cb1b9fa3fd773a69fc4c66e68cbb3967a29f4d83",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/shelter_bus.blend",
+      "size_in_bytes": 259330,
+      "hash": "SHA256:1f3e6268038b4e87c10bd2e43845b705f41f4f57300714963f0184bf386768b3",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/shelter_tram.blend",
+      "size_in_bytes": 254157,
+      "hash": "SHA256:5cd3d3ea093672494ab22a6ba36f532804295fed51819c0f8b7333d2f737add6",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/sign_bus_stop.blend",
+      "size_in_bytes": 124970,
+      "hash": "SHA256:7b8c7dd9d1a0bbce9f2ec36c50459d51beffdd10f4a508476af89720a7146467",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/sign_tram_stop.blend",
+      "size_in_bytes": 124435,
+      "hash": "SHA256:79aee6f8d0692594abca25f65b8bf716ec308698d7565085275b0e0372ae281b",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/signal_kerb.blend",
+      "size_in_bytes": 165625,
+      "hash": "SHA256:692cbf0f91cf9532f4f1d7f5ac53f68306794b911bce646cc9c7c53e708195f4",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/signal_overhung.blend",
+      "size_in_bytes": 215292,
+      "hash": "SHA256:4cb48646a90e9403e61bb743d51b2c0c8cf952652f857f16c8a72bea43a8a014",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/signal_pedestrian.blend",
+      "size_in_bytes": 131520,
+      "hash": "SHA256:19700f3643b8d421b5b0c9a0e4c53c3fb28c425080d80f0621ac7968db7a3a3a",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/street_lamp.blend",
+      "size_in_bytes": 108739,
+      "hash": "SHA256:cd011f107f9fc5137b0d5c575707fb8a2bf0d7a43cf2169f7ca8773e1cd0b322",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "street/ticket_machine.blend",
+      "size_in_bytes": 141784,
+      "hash": "SHA256:ddea65a1b8ac5feb8cf9b0d31eec3cd45ab05516079f34563332ad7f3ad5446a",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/car_compact.blend",
+      "size_in_bytes": 12682469,
+      "hash": "SHA256:2e6aa95af6b26748c9b532e6cc44872d589249807512ee02c9a2d64c09f322d3",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/car_retro.blend",
+      "size_in_bytes": 11567725,
+      "hash": "SHA256:d9f0b65da960415da5d51ecdd64e53163af13a0851213e0c2fb0f6e575e73448",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/car_sport_suv.blend",
+      "size_in_bytes": 15330637,
+      "hash": "SHA256:cc1d7de72fa94b1d7aa8a8d09ea2dbd3faea720c9b38ca89f7ba51a12ab0ea1a",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/city_bus.blend",
+      "size_in_bytes": 942230,
+      "hash": "SHA256:5a8ea151f2e46fd6f91f6ae9b38e9f4aef967f284958c17ae8767b0b2c000d3a",
+      "blender_version": "5.3.31"
+    }
+  ]
+}

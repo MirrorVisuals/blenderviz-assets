@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 74476634,
+  "asset_count": 20,
+  "file_count": 20,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:fb6cfc51c71e9b452d620d57ae52dd8c84c40c9ff839e46b4f9304ac234dac9d"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "People",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001"
+      ],
+      "simple_name": "People"
+    },
+    {
+      "path": "Street/Lamps",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0005"
+      ],
+      "simple_name": "Street-Lamps"
+    },
+    {
+      "path": "Street/Stops",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004"
+      ],
+      "simple_name": "Street-Stops"
+    },
+    {
+      "path": "Street/Traffic Lights",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003"
+      ],
+      "simple_name": "Street-Traffic Lights"
+    },
+    {
+      "path": "Vehicles",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002"
+      ],
+      "simple_name": "Vehicles"
+    }
+  ]
+}

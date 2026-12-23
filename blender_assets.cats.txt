@@ -1,0 +1,8 @@
+# This is an Asset Catalog Definition file for Blender.
+VERSION 1
+
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001:People:People
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002:Vehicles:Vehicles
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003:Street/Traffic Lights:Street-Traffic Lights
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004:Street/Stops:Street-Stops
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0005:Street/Lamps:Street-Lamps
