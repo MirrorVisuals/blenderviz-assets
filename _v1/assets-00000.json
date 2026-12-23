@@ -624,7 +624,7 @@
       },
       "thumbnail": {
         "url": "vehicles/city_bus_thumbnails/Object/city-bus.webp",
-        "hash": "SHA256:cf14699560e2c56a0eb34311d3fc6847a9336f2347b315ee48fc56ab3c7a83ea"
+        "hash": "SHA256:f89dd6445cf0b7aa049e18afd960723074cd2ef47c9cb895ec9fb1e8989de2b3"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -765,8 +765,8 @@
     },
     {
       "path": "vehicles/city_bus.blend",
-      "size_in_bytes": 942230,
-      "hash": "SHA256:5a8ea151f2e46fd6f91f6ae9b38e9f4aef967f284958c17ae8767b0b2c000d3a",
+      "size_in_bytes": 941166,
+      "hash": "SHA256:3a34d7266488ca2d3e825bde3686dd7c03542a1ddf33fbf3e4863d01861734f3",
       "blender_version": "5.3.31"
     }
   ]
