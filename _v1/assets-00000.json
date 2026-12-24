@@ -1,19 +1,19 @@
 {
-  "asset_count": 24,
-  "file_count": 24,
+  "asset_count": 27,
+  "file_count": 27,
   "assets": [
     {
-      "name": "Cyclist",
+      "name": "Man Jacket",
       "id_type": "COLLECTION",
       "files": [
-        "people/cyclist.blend"
+        "people/man_jacket.blend"
       ],
       "bl_versions": {
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "people/cyclist_thumbnails/Collection/cyclist.webp",
-        "hash": "SHA256:696d1857ab3c639c3aa1f62d6af68af54fd4f1441f161f8a60079d5d0bda6eeb"
+        "url": "people/man_jacket_thumbnails/Collection/man-jacket.webp",
+        "hash": "SHA256:d25db95203486221b034f01cbb76b37272f5cbf91f14608668a0165b36eaccf3"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
@@ -21,76 +21,57 @@
           "person",
           "rigged",
           "walk",
-          "cyclist",
-          "helmet"
-        ],
-        "author": "BlenderViz",
-        "description": "Rigged cyclist with a helmet. Walk, Stand and Ride are on the rig as NLA tracks"
-      }
-    },
-    {
-      "name": "Man Coat",
-      "id_type": "COLLECTION",
-      "files": [
-        "people/man_coat.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "people/man_coat_thumbnails/Collection/man-coat.webp",
-        "hash": "SHA256:7cb0f910b9a4c912f96eba62679309657bff3eb2598c819b806575de65b47f4f"
-      },
-      "meta": {
-        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
-        "tags": [
-          "person",
-          "rigged",
-          "walk",
-          "man"
-        ],
-        "author": "BlenderViz",
-        "description": "Rigged man in a coat. Walk, Stand and Ride are on the rig as NLA tracks"
-      }
-    },
-    {
-      "name": "Man Tee",
-      "id_type": "COLLECTION",
-      "files": [
-        "people/man_tee.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "people/man_tee_thumbnails/Collection/man-tee.webp",
-        "hash": "SHA256:d289ee583f52e378210c16f44c7549bb402e830c263dfa1ef54c4a11fc5ef42f"
-      },
-      "meta": {
-        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
-        "tags": [
-          "person",
-          "rigged",
-          "walk",
+          "sit",
+          "ride",
           "man",
+          "casual",
+          "jacket"
+        ],
+        "author": "BlenderViz",
+        "description": "Man in a green jacket and jeans. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Man Polo",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/man_polo.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/man_polo_thumbnails/Collection/man-polo.webp",
+        "hash": "SHA256:0d34eacc880d04755846fb3e821c5fa8fadd00acc9bb5d58f3096017ba038763"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "sit",
+          "ride",
+          "man",
+          "casual",
           "summer"
         ],
         "author": "BlenderViz",
-        "description": "Rigged man in a T-shirt and shorts. Walk, Stand and Ride are on the rig as NLA tracks"
+        "description": "Man in a red polo shirt. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
       }
     },
     {
-      "name": "Woman Blazer",
+      "name": "Man Shirt",
       "id_type": "COLLECTION",
       "files": [
-        "people/woman_blazer.blend"
+        "people/man_shirt.blend"
       ],
       "bl_versions": {
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "people/woman_blazer_thumbnails/Collection/woman-blazer.webp",
-        "hash": "SHA256:1ee553d2b5ebe16d071e05f1dd415b24514ee3e17660824844d7c4631bd88bb1"
+        "url": "people/man_shirt_thumbnails/Collection/man-shirt.webp",
+        "hash": "SHA256:81e8c0caa68c468885eca76564c73722f1cc8fdc935db50b2ab3892e24217f09"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
@@ -98,10 +79,72 @@
           "person",
           "rigged",
           "walk",
-          "woman"
+          "sit",
+          "ride",
+          "man",
+          "casual",
+          "shirt"
         ],
         "author": "BlenderViz",
-        "description": "Rigged woman in a blazer. Walk, Stand and Ride are on the rig as NLA tracks"
+        "description": "Man in a blue shirt and jeans. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Man Suit",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/man_suit.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/man_suit_thumbnails/Collection/man-suit.webp",
+        "hash": "SHA256:0ebb6c988d022d7bcd8de46fc307800d3725d11536a6850af8bd2270f4c80c52"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "sit",
+          "ride",
+          "man",
+          "business",
+          "suit"
+        ],
+        "author": "BlenderViz",
+        "description": "Man in a dark suit and tie. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Woman Dress",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/woman_dress.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/woman_dress_thumbnails/Collection/woman-dress.webp",
+        "hash": "SHA256:a6b5883fe44b3336d31828651bf54a960e991ee4c73ab9420b73701da0f71005"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "sit",
+          "ride",
+          "woman",
+          "summer",
+          "dress"
+        ],
+        "author": "BlenderViz",
+        "description": "Woman in a green dress. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
       }
     },
     {
@@ -115,7 +158,7 @@
       },
       "thumbnail": {
         "url": "people/woman_jumper_thumbnails/Collection/woman-jumper.webp",
-        "hash": "SHA256:dc40b4345604c54a68d5216f874fb56a330ffc7746096bcb31c19ea3d922b812"
+        "hash": "SHA256:bc35b924dc9a4c3e270e58658997a603c216214901fb9d4e32c35b45d810b9ba"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
@@ -123,10 +166,73 @@
           "person",
           "rigged",
           "walk",
-          "woman"
+          "sit",
+          "ride",
+          "woman",
+          "casual",
+          "jumper"
         ],
         "author": "BlenderViz",
-        "description": "Rigged woman in a jumper and jeans. Walk, Stand and Ride are on the rig as NLA tracks"
+        "description": "Woman in a green jumper. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Woman Skirt",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/woman_skirt.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/woman_skirt_thumbnails/Collection/woman-skirt.webp",
+        "hash": "SHA256:8ba792abe5de066f8784fe18ee5992a2551e8baddf6c50324b1c3084b9046aae"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "sit",
+          "ride",
+          "woman",
+          "office",
+          "skirt",
+          "business"
+        ],
+        "author": "BlenderViz",
+        "description": "Woman in a striped blouse and a skirt. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Woman Suit",
+      "id_type": "COLLECTION",
+      "files": [
+        "people/woman_suit.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "people/woman_suit_thumbnails/Collection/woman-suit.webp",
+        "hash": "SHA256:ec70404821079cdcefcca62185ec772d99459076b377877703ea47216363790d"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001",
+        "tags": [
+          "person",
+          "rigged",
+          "walk",
+          "sit",
+          "ride",
+          "woman",
+          "business",
+          "suit"
+        ],
+        "author": "BlenderViz",
+        "description": "Woman in a beige suit. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
       }
     },
     {
@@ -716,33 +822,51 @@
   ],
   "files": [
     {
-      "path": "people/cyclist.blend",
-      "size_in_bytes": 6686367,
-      "hash": "SHA256:bdb28cdd28d107da03c8bea921d04105d9cd684b45cfa6188dcb25d774132497",
+      "path": "people/man_jacket.blend",
+      "size_in_bytes": 24333584,
+      "hash": "SHA256:3bbf7cbe3c404646190e924343f3dc8ddfdd30797c36fe27e170a89e0cb3bdf1",
       "blender_version": "5.3.31"
     },
     {
-      "path": "people/man_coat.blend",
-      "size_in_bytes": 6291456,
-      "hash": "SHA256:7f5fa7b8d4471a58553aacf563edf827335db9eb02657632ebf8c2691e61e2db",
+      "path": "people/man_polo.blend",
+      "size_in_bytes": 20470071,
+      "hash": "SHA256:51d0f079d7e166f3c395bd95bdb1d06b3947c700202502a6a3ee909148ae0db1",
       "blender_version": "5.3.31"
     },
     {
-      "path": "people/man_tee.blend",
-      "size_in_bytes": 6016181,
-      "hash": "SHA256:488192e2cccdb3561b8054705bb237ce85c0eb8008b98ae669b66606bbb26449",
+      "path": "people/man_shirt.blend",
+      "size_in_bytes": 27639675,
+      "hash": "SHA256:76b2285ca259b1e51535e061b85d5c2bb97ad157dd66c91b3a5f771cb83fd2b7",
       "blender_version": "5.3.31"
     },
     {
-      "path": "people/woman_blazer.blend",
-      "size_in_bytes": 6704494,
-      "hash": "SHA256:2895aa2441022189c758b2645c365af8dd7028f5d6b185aa7649eca8f2dd2bac",
+      "path": "people/man_suit.blend",
+      "size_in_bytes": 17956220,
+      "hash": "SHA256:a5ce87bb7a990d6bd4988a52a3d51e96f8ada31a0b4d7d023dd983b25e2a5307",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/woman_dress.blend",
+      "size_in_bytes": 22659711,
+      "hash": "SHA256:233eba89a03fcbaac3a92b7ee6c45e44a683401ee7294be9d313617723c13aee",
       "blender_version": "5.3.31"
     },
     {
       "path": "people/woman_jumper.blend",
-      "size_in_bytes": 6456488,
-      "hash": "SHA256:96a8cc90c375e5f2cab72926ff6e83cd57570dfd8a98fd5d4a5e0975754b1c96",
+      "size_in_bytes": 19655790,
+      "hash": "SHA256:26574f9d10706e9c87b8bebaba61f2c771a2d86331e685a781acdeb58d43b586",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/woman_skirt.blend",
+      "size_in_bytes": 22416264,
+      "hash": "SHA256:df6ecade776be3a41f4d5892c2508e0610ec0f118c4f144f9ff9aa8722acc53b",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "people/woman_suit.blend",
+      "size_in_bytes": 19335789,
+      "hash": "SHA256:6a04e60c1d1a3dc21a6f96b14f3c627cc4aade34f35f1cf959b9b6564b44274a",
       "blender_version": "5.3.31"
     },
     {
