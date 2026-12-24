@@ -1,6 +1,6 @@
 {
-  "asset_count": 27,
-  "file_count": 27,
+  "asset_count": 29,
+  "file_count": 29,
   "assets": [
     {
       "name": "Man Jacket",
@@ -675,6 +675,31 @@
       }
     },
     {
+      "name": "Classic Bicycle",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/classic_bicycle.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/classic_bicycle_thumbnails/Collection/classic-bicycle.webp",
+        "hash": "SHA256:d0b4aad8ba1580e16eaf84815f5c8dce79d1484003d3b6588288e4ef0a861400"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "bicycle",
+          "bike"
+        ],
+        "author": "by__Rx",
+        "description": "Town bicycle with a basket. \"Classic Bicycle | LowPoly | Game ready\" by by__Rx, https://sketchfab.com/3d-models/da6507928c0c4a5c8776008cdb9f747e. Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for this library: real size, wheels as separate objects, smaller textures",
+        "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+        "copyright": "by__Rx, https://sketchfab.com/3d-models/da6507928c0c4a5c8776008cdb9f747e"
+      }
+    },
+    {
       "name": "Coupe SUV",
       "id_type": "COLLECTION",
       "files": [
@@ -769,6 +794,32 @@
         ],
         "author": "BlenderViz",
         "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Old Bicycle",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/old_bicycle.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/old_bicycle_thumbnails/Collection/old-bicycle.webp",
+        "hash": "SHA256:522dceeed211c0df95f105b2c50a0790584f867bca5ba62b762d02f3a30290b9"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "bicycle",
+          "bike",
+          "old"
+        ],
+        "author": "tidominer",
+        "description": "Old bicycle with a carrier. \"Old Bicycle\" by tidominer, https://sketchfab.com/3d-models/17ab00cb733443a2b552a2b620a68087. Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed for this library: real size, wheels as separate objects",
+        "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+        "copyright": "tidominer, https://sketchfab.com/3d-models/17ab00cb733443a2b552a2b620a68087"
       }
     },
     {
@@ -948,6 +999,12 @@
       "blender_version": "5.3.31"
     },
     {
+      "path": "vehicles/classic_bicycle.blend",
+      "size_in_bytes": 8485628,
+      "hash": "SHA256:392ce0f7afe7eb1e52c9634f791262f5215b3e0c7631a7bc93d437e0a1101866",
+      "blender_version": "5.3.31"
+    },
+    {
       "path": "vehicles/coupe_suv.blend",
       "size_in_bytes": 14154741,
       "hash": "SHA256:00be55759b067419cd0fefc512ad1ab538aad88ac4cf2bcd694e1245ca2af182",
@@ -969,6 +1026,12 @@
       "path": "vehicles/ocean_suv.blend",
       "size_in_bytes": 15109122,
       "hash": "SHA256:0e9e56e05fdbbf8dc628fd7be76c7adacdc359bbeca371b272f03d3d285924a7",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/old_bicycle.blend",
+      "size_in_bytes": 1716639,
+      "hash": "SHA256:98701455945b5121f3a59299ec5b5328e7fe1dc28c32253f636302a8032a59fb",
       "blender_version": "5.3.31"
     },
     {
