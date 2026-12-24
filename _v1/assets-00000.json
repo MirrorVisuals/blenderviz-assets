@@ -1,6 +1,6 @@
 {
-  "asset_count": 20,
-  "file_count": 20,
+  "asset_count": 22,
+  "file_count": 22,
   "assets": [
     {
       "name": "Cyclist",
@@ -511,73 +511,6 @@
       }
     },
     {
-      "name": "Car Compact",
-      "id_type": "COLLECTION",
-      "files": [
-        "vehicles/car_compact.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "vehicles/car_compact_thumbnails/Collection/car-compact.webp",
-        "hash": "SHA256:0ac6ddbe3d1479799f98a536f4778ebad98abfc77c44fd1f1456539fc525b917"
-      },
-      "meta": {
-        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
-        "tags": [
-          "car"
-        ],
-        "author": "BlenderViz",
-        "description": "Compact car, own design"
-      }
-    },
-    {
-      "name": "Car Retro",
-      "id_type": "COLLECTION",
-      "files": [
-        "vehicles/car_retro.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "vehicles/car_retro_thumbnails/Collection/car-retro.webp",
-        "hash": "SHA256:273b4998d31d995d2d5bad7fd61ade5415fb7951c0ecff51cba2589a3820a013"
-      },
-      "meta": {
-        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
-        "tags": [
-          "car"
-        ],
-        "author": "BlenderViz",
-        "description": "Small retro hatchback, own design"
-      }
-    },
-    {
-      "name": "Car Sport",
-      "id_type": "COLLECTION",
-      "files": [
-        "vehicles/car_sport_suv.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "vehicles/car_sport_suv_thumbnails/Collection/car-sport.webp",
-        "hash": "SHA256:322cc7ef1e8cfc57aca66ea18107f6a8449b85b46989feba326df5e29a1d7e80"
-      },
-      "meta": {
-        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
-        "tags": [
-          "car",
-          "suv"
-        ],
-        "author": "BlenderViz",
-        "description": "Sport SUV, own design"
-      }
-    },
-    {
       "name": "City Bus",
       "id_type": "OBJECT",
       "files": [
@@ -609,6 +542,127 @@
             "itemtype": "IDP_FLOAT"
           }
         ]
+      }
+    },
+    {
+      "name": "Electric Retro Hatch",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/electric_retro_hatch.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/electric_retro_hatch_thumbnails/Collection/electric-retro-hatch.webp",
+        "hash": "SHA256:0127c96ff3420dccfd490f57e37de8867b61baf47899020ca326b7201af67905"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "hatchback",
+          "retro"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Electric Fastback",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/fastback.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/fastback_thumbnails/Collection/electric-fastback.webp",
+        "hash": "SHA256:01a6d97b44604f1c3531815838ec6124de0538f18a3b7ad5cd2e6b40285242d1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "fastback"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Ocean SUV",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/ocean_suv.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/ocean_suv_thumbnails/Collection/ocean-suv.webp",
+        "hash": "SHA256:74e49bef679fe542b9dd9a3d0e878a904dbad81568f50fa2d226eac8ef1ad505"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "suv"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Electric Saloon",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/saloon.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/saloon_thumbnails/Collection/electric-saloon.webp",
+        "hash": "SHA256:2d71899c9ee03f24266f5a4ec4e8847be3a138a9247801dbb3578c2ec0111e9b"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "saloon"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Small Electric Hatch",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/small_electric_hatch.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/small_electric_hatch_thumbnails/Collection/small-electric-hatch.webp",
+        "hash": "SHA256:e2e9e58f20fe0a19e8bf5c918eb806cf4be91bccc1f1fb16537d5df00b69184a"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "hatchback"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
       }
     }
   ],
@@ -710,27 +764,39 @@
       "blender_version": "5.3.31"
     },
     {
-      "path": "vehicles/car_compact.blend",
-      "size_in_bytes": 12438717,
-      "hash": "SHA256:945c50f978227f0710af8e14f9d31d159de35a6b96dc7f6d6ce8a89134a54f27",
-      "blender_version": "5.3.31"
-    },
-    {
-      "path": "vehicles/car_retro.blend",
-      "size_in_bytes": 10989506,
-      "hash": "SHA256:ce43b26a7f83a6e8d8482d69ca25e092f0c6827c2e36dd7ac17d4dc921f827ee",
-      "blender_version": "5.3.31"
-    },
-    {
-      "path": "vehicles/car_sport_suv.blend",
-      "size_in_bytes": 14914929,
-      "hash": "SHA256:915793db207ebd940a712b9e4626de67e9e28b85410ac62be816387090a9af0e",
-      "blender_version": "5.3.31"
-    },
-    {
       "path": "vehicles/city_bus.blend",
       "size_in_bytes": 941166,
       "hash": "SHA256:3a34d7266488ca2d3e825bde3686dd7c03542a1ddf33fbf3e4863d01861734f3",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/electric_retro_hatch.blend",
+      "size_in_bytes": 13089533,
+      "hash": "SHA256:16a66a6aefcac9eaa98dedac902b0647b860582bf45a53d29eae83780407b80b",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/fastback.blend",
+      "size_in_bytes": 15677115,
+      "hash": "SHA256:fc06f95fd43104194365f77c75ec6a4db50d5ce9120ae089960f5a5243b37134",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/ocean_suv.blend",
+      "size_in_bytes": 15109122,
+      "hash": "SHA256:0e9e56e05fdbbf8dc628fd7be76c7adacdc359bbeca371b272f03d3d285924a7",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/saloon.blend",
+      "size_in_bytes": 12556338,
+      "hash": "SHA256:24860b3ec98d7e2b169e71480cd074c449a1f2a49013a70400a2f643b9c92de6",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/small_electric_hatch.blend",
+      "size_in_bytes": 18111459,
+      "hash": "SHA256:d94fce0f09ff34b938b689733167787a4eceb5d545b236a368c25827ed6d7258",
       "blender_version": "5.3.31"
     }
   ]
