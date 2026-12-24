@@ -627,7 +627,7 @@
       },
       "thumbnail": {
         "url": "vehicles/boxy_suv_thumbnails/Collection/boxy-suv.webp",
-        "hash": "SHA256:896ab818cddc71c241a75646152bc470f7deeff94077394652729ef132b2b510"
+        "hash": "SHA256:678729c7868c3467bf38b39e0f837991c241aeeb9c96013f788b610dfc8063b8"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -710,7 +710,7 @@
       },
       "thumbnail": {
         "url": "vehicles/coupe_suv_thumbnails/Collection/coupe-suv.webp",
-        "hash": "SHA256:32ab8a924a32652796b225296667466663831f7d74dec2bfd9622766cac89415"
+        "hash": "SHA256:048097cd95ab9b7f1954b96076011297d912c288707dffd23a931b3426bfbfbd"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -734,7 +734,7 @@
       },
       "thumbnail": {
         "url": "vehicles/electric_retro_hatch_thumbnails/Collection/electric-retro-hatch.webp",
-        "hash": "SHA256:0127c96ff3420dccfd490f57e37de8867b61baf47899020ca326b7201af67905"
+        "hash": "SHA256:60ac2b279ed2aa2e20c51094a183286eb48c30421c9e1888d4069f157efe7a45"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -745,7 +745,7 @@
           "retro"
         ],
         "author": "BlenderViz",
-        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     },
     {
@@ -759,7 +759,7 @@
       },
       "thumbnail": {
         "url": "vehicles/fastback_thumbnails/Collection/electric-fastback.webp",
-        "hash": "SHA256:01a6d97b44604f1c3531815838ec6124de0538f18a3b7ad5cd2e6b40285242d1"
+        "hash": "SHA256:a8a03b425696d59615cf33f46ef66963f6fbf121b9bbe9f0b316bb3abf98fae0"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -769,7 +769,7 @@
           "fastback"
         ],
         "author": "BlenderViz",
-        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     },
     {
@@ -783,7 +783,7 @@
       },
       "thumbnail": {
         "url": "vehicles/ocean_suv_thumbnails/Collection/ocean-suv.webp",
-        "hash": "SHA256:74e49bef679fe542b9dd9a3d0e878a904dbad81568f50fa2d226eac8ef1ad505"
+        "hash": "SHA256:88739b793b83ff4f5320bcf8cdd8d131f315fb7e7d78dac84f79f574801685fb"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -793,7 +793,7 @@
           "suv"
         ],
         "author": "BlenderViz",
-        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     },
     {
@@ -833,7 +833,7 @@
       },
       "thumbnail": {
         "url": "vehicles/saloon_thumbnails/Collection/electric-saloon.webp",
-        "hash": "SHA256:2d71899c9ee03f24266f5a4ec4e8847be3a138a9247801dbb3578c2ec0111e9b"
+        "hash": "SHA256:22b1bc19551fc5ff97f1129b22592c83eb291505b443dfe0f89f87ce55be1f71"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -843,7 +843,7 @@
           "saloon"
         ],
         "author": "BlenderViz",
-        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     },
     {
@@ -857,7 +857,7 @@
       },
       "thumbnail": {
         "url": "vehicles/small_electric_hatch_thumbnails/Collection/small-electric-hatch.webp",
-        "hash": "SHA256:e2e9e58f20fe0a19e8bf5c918eb806cf4be91bccc1f1fb16537d5df00b69184a"
+        "hash": "SHA256:25ae95194f32cea1eccb2e0bc7506285b4b1b27b0e3b4c2e3b2a888faf59bb71"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -867,7 +867,7 @@
           "hatchback"
         ],
         "author": "BlenderViz",
-        "description": "Modelled by hand after a present-day electric car. No badges. Wheels and brakes are separate objects"
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     }
   ],
@@ -988,8 +988,8 @@
     },
     {
       "path": "vehicles/boxy_suv.blend",
-      "size_in_bytes": 14261318,
-      "hash": "SHA256:78cc64320ce15f1a8aee763ce67edc468096973f0a60bf1dd6577aec2dd99600",
+      "size_in_bytes": 14550106,
+      "hash": "SHA256:15570b10f1b7f4dc36be6c4e5e0ad2da4e52d2bb3f0349e2f489b6cf7a1364bf",
       "blender_version": "5.3.31"
     },
     {
@@ -1006,26 +1006,26 @@
     },
     {
       "path": "vehicles/coupe_suv.blend",
-      "size_in_bytes": 14154741,
-      "hash": "SHA256:00be55759b067419cd0fefc512ad1ab538aad88ac4cf2bcd694e1245ca2af182",
+      "size_in_bytes": 14445802,
+      "hash": "SHA256:5b6e39429e46918f5ba9be4790177bf36165348d1a16dd54e29c323042a76d9b",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/electric_retro_hatch.blend",
-      "size_in_bytes": 13089533,
-      "hash": "SHA256:16a66a6aefcac9eaa98dedac902b0647b860582bf45a53d29eae83780407b80b",
+      "size_in_bytes": 13364266,
+      "hash": "SHA256:dc42879a5955c63308b0ea6e022885838a18eee0bf5e73cfeb9106864d9e3db8",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/fastback.blend",
-      "size_in_bytes": 15677115,
-      "hash": "SHA256:fc06f95fd43104194365f77c75ec6a4db50d5ce9120ae089960f5a5243b37134",
+      "size_in_bytes": 15935637,
+      "hash": "SHA256:feadca742fed0618def72e3703ce7275219047b7df422dd3c0e27326165bfc8f",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/ocean_suv.blend",
-      "size_in_bytes": 15109122,
-      "hash": "SHA256:0e9e56e05fdbbf8dc628fd7be76c7adacdc359bbeca371b272f03d3d285924a7",
+      "size_in_bytes": 15553518,
+      "hash": "SHA256:6bbcbebaf3683e45aab4093b950817778bf9190ffcffc0b3b5c078e0557a8f9b",
       "blender_version": "5.3.31"
     },
     {
@@ -1036,14 +1036,14 @@
     },
     {
       "path": "vehicles/saloon.blend",
-      "size_in_bytes": 12556338,
-      "hash": "SHA256:24860b3ec98d7e2b169e71480cd074c449a1f2a49013a70400a2f643b9c92de6",
+      "size_in_bytes": 12780658,
+      "hash": "SHA256:fbe76e6563c769144e1a7d2decca74aeeeb87b71a5a19ded5175d3a60d564ba5",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/small_electric_hatch.blend",
-      "size_in_bytes": 18111459,
-      "hash": "SHA256:d94fce0f09ff34b938b689733167787a4eceb5d545b236a368c25827ed6d7258",
+      "size_in_bytes": 18527812,
+      "hash": "SHA256:fcb0355fe1300c55656cdbfef8d377069742e96566fc823a34fdb8a6db0f96a2",
       "blender_version": "5.3.31"
     }
   ]
