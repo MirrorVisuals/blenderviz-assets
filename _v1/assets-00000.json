@@ -627,7 +627,7 @@
       },
       "thumbnail": {
         "url": "vehicles/boxy_suv_thumbnails/Collection/boxy-suv.webp",
-        "hash": "SHA256:678729c7868c3467bf38b39e0f837991c241aeeb9c96013f788b610dfc8063b8"
+        "hash": "SHA256:58154419d1e0f16d659e6e88390d0c98fc4cf46a115e75fe14e89dc7948c1d58"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -710,7 +710,7 @@
       },
       "thumbnail": {
         "url": "vehicles/coupe_suv_thumbnails/Collection/coupe-suv.webp",
-        "hash": "SHA256:048097cd95ab9b7f1954b96076011297d912c288707dffd23a931b3426bfbfbd"
+        "hash": "SHA256:b6b4c3fd5f3c1639a3d0aee159f2b7a12d75d50cb79be07bb6f1d161522d73e1"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -734,7 +734,7 @@
       },
       "thumbnail": {
         "url": "vehicles/electric_retro_hatch_thumbnails/Collection/electric-retro-hatch.webp",
-        "hash": "SHA256:60ac2b279ed2aa2e20c51094a183286eb48c30421c9e1888d4069f157efe7a45"
+        "hash": "SHA256:124718daebaee0199b3b438e091d584d8c9dc653e4d328fd96ee4a8de0642575"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -759,7 +759,7 @@
       },
       "thumbnail": {
         "url": "vehicles/fastback_thumbnails/Collection/electric-fastback.webp",
-        "hash": "SHA256:a8a03b425696d59615cf33f46ef66963f6fbf121b9bbe9f0b316bb3abf98fae0"
+        "hash": "SHA256:25ef262406ab723d8180fd429bac1a774154e015ffac3332b3ee14aa3ca08782"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -783,7 +783,7 @@
       },
       "thumbnail": {
         "url": "vehicles/ocean_suv_thumbnails/Collection/ocean-suv.webp",
-        "hash": "SHA256:88739b793b83ff4f5320bcf8cdd8d131f315fb7e7d78dac84f79f574801685fb"
+        "hash": "SHA256:83d3c2d8b02085b5ea659e8f4039f8d48096275ded6dd10348f5ab6446f857bd"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -833,7 +833,7 @@
       },
       "thumbnail": {
         "url": "vehicles/saloon_thumbnails/Collection/electric-saloon.webp",
-        "hash": "SHA256:22b1bc19551fc5ff97f1129b22592c83eb291505b443dfe0f89f87ce55be1f71"
+        "hash": "SHA256:ab4b5f42ce881a4409982313fb60c03248bac1662a5435508330905e8253552c"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -857,7 +857,7 @@
       },
       "thumbnail": {
         "url": "vehicles/small_electric_hatch_thumbnails/Collection/small-electric-hatch.webp",
-        "hash": "SHA256:25ae95194f32cea1eccb2e0bc7506285b4b1b27b0e3b4c2e3b2a888faf59bb71"
+        "hash": "SHA256:78b9b8b57fe84b027c7bda51e7489731a73ec93a9b88d19807af0815f5127858"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -988,8 +988,8 @@
     },
     {
       "path": "vehicles/boxy_suv.blend",
-      "size_in_bytes": 14550106,
-      "hash": "SHA256:15570b10f1b7f4dc36be6c4e5e0ad2da4e52d2bb3f0349e2f489b6cf7a1364bf",
+      "size_in_bytes": 14551698,
+      "hash": "SHA256:bae2313ddc7677562b78719e1e134674dc52541e5b59f8e4bbfc4587717a2d3e",
       "blender_version": "5.3.31"
     },
     {
@@ -1006,26 +1006,26 @@
     },
     {
       "path": "vehicles/coupe_suv.blend",
-      "size_in_bytes": 14445802,
-      "hash": "SHA256:5b6e39429e46918f5ba9be4790177bf36165348d1a16dd54e29c323042a76d9b",
+      "size_in_bytes": 14446937,
+      "hash": "SHA256:c993941a8fcb17d395cb230c8565f425ced76933fe02ae747e190a396e5aacc2",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/electric_retro_hatch.blend",
-      "size_in_bytes": 13364266,
-      "hash": "SHA256:dc42879a5955c63308b0ea6e022885838a18eee0bf5e73cfeb9106864d9e3db8",
+      "size_in_bytes": 13364744,
+      "hash": "SHA256:09592291d0683ffd326d634a84e321524a32b1e4313661de8a4f4911352b70be",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/fastback.blend",
-      "size_in_bytes": 15935637,
-      "hash": "SHA256:feadca742fed0618def72e3703ce7275219047b7df422dd3c0e27326165bfc8f",
+      "size_in_bytes": 15935525,
+      "hash": "SHA256:c46af43871aa9a2be47c73dac7beff6e848d40ed5ca6d640e4d4cd5457c09d3e",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/ocean_suv.blend",
-      "size_in_bytes": 15553518,
-      "hash": "SHA256:6bbcbebaf3683e45aab4093b950817778bf9190ffcffc0b3b5c078e0557a8f9b",
+      "size_in_bytes": 15557584,
+      "hash": "SHA256:2c51c1bb6f502a5ae08a90676c1c7aaf346ef1ea4d019d95a0869028fae4c8bd",
       "blender_version": "5.3.31"
     },
     {
@@ -1036,14 +1036,14 @@
     },
     {
       "path": "vehicles/saloon.blend",
-      "size_in_bytes": 12780658,
-      "hash": "SHA256:fbe76e6563c769144e1a7d2decca74aeeeb87b71a5a19ded5175d3a60d564ba5",
+      "size_in_bytes": 12779740,
+      "hash": "SHA256:28299665427063c4eadcdd68bf2e08e0c6733b715e9c648809dbd8d7da08fa0d",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/small_electric_hatch.blend",
-      "size_in_bytes": 18527812,
-      "hash": "SHA256:fcb0355fe1300c55656cdbfef8d377069742e96566fc823a34fdb8a6db0f96a2",
+      "size_in_bytes": 18530434,
+      "hash": "SHA256:07834e7dad96f0aaa1ca8256428ba8a2efed1733e9ae6aed2234abb62f6a42c5",
       "blender_version": "5.3.31"
     }
   ]
