@@ -13,7 +13,7 @@ Then pick the library in the Asset Browser.
 ## What is in it
 
 - **People**: five rigged people. Walk, Stand and Ride are NLA tracks on the rig: turn on the one you want. The number `stride` on the rig is how far one walk cycle goes, in metres.
-- **Vehicles**: five electric cars (saloon, SUV, fastback, two hatchbacks) and a 12 m city bus. The cars are modelled by hand after present-day cars and carry no badges. Wheels and brakes are separate objects, so the BlenderViz traffic can roll and steer them.
+- **Vehicles**: seven cars (saloon, fastback, two hatchbacks, three SUVs) and a 12 m city bus. The cars are modelled by hand after present-day cars and carry no badges. Wheels and brakes are separate objects, so the BlenderViz traffic can roll and steer them.
 - **Street**: traffic lights (kerb, overhung, pedestrian), bus and tram shelters, stop signs, a ticket machine, a bin, a railing, a street lamp.
 
 The people are built on a mesh exported from MakeHuman (CC0).

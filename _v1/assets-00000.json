@@ -1,6 +1,6 @@
 {
-  "asset_count": 22,
-  "file_count": 22,
+  "asset_count": 24,
+  "file_count": 24,
   "assets": [
     {
       "name": "Cyclist",
@@ -511,6 +511,30 @@
       }
     },
     {
+      "name": "Boxy SUV",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/boxy_suv.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/boxy_suv_thumbnails/Collection/boxy-suv.webp",
+        "hash": "SHA256:896ab818cddc71c241a75646152bc470f7deeff94077394652729ef132b2b510"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "electric",
+          "suv"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "City Bus",
       "id_type": "OBJECT",
       "files": [
@@ -542,6 +566,30 @@
             "itemtype": "IDP_FLOAT"
           }
         ]
+      }
+    },
+    {
+      "name": "Coupe SUV",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/coupe_suv.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "vehicles/coupe_suv_thumbnails/Collection/coupe-suv.webp",
+        "hash": "SHA256:32ab8a924a32652796b225296667466663831f7d74dec2bfd9622766cac89415"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "suv",
+          "coupe"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
       }
     },
     {
@@ -764,9 +812,21 @@
       "blender_version": "5.3.31"
     },
     {
+      "path": "vehicles/boxy_suv.blend",
+      "size_in_bytes": 14261318,
+      "hash": "SHA256:78cc64320ce15f1a8aee763ce67edc468096973f0a60bf1dd6577aec2dd99600",
+      "blender_version": "5.3.31"
+    },
+    {
       "path": "vehicles/city_bus.blend",
       "size_in_bytes": 941166,
       "hash": "SHA256:3a34d7266488ca2d3e825bde3686dd7c03542a1ddf33fbf3e4863d01861734f3",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/coupe_suv.blend",
+      "size_in_bytes": 14154741,
+      "hash": "SHA256:00be55759b067419cd0fefc512ad1ab538aad88ac4cf2bcd694e1245ca2af182",
       "blender_version": "5.3.31"
     },
     {
