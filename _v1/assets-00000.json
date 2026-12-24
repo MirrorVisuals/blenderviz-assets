@@ -512,7 +512,7 @@
     },
     {
       "name": "Car Compact",
-      "id_type": "OBJECT",
+      "id_type": "COLLECTION",
       "files": [
         "vehicles/car_compact.blend"
       ],
@@ -520,8 +520,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "vehicles/car_compact_thumbnails/Object/car-compact.webp",
-        "hash": "SHA256:b4af30af8694590aa9fd95b12cd1c0ed9d6a5114f0bceba9735cebb91effd4f8"
+        "url": "vehicles/car_compact_thumbnails/Collection/car-compact.webp",
+        "hash": "SHA256:0ac6ddbe3d1479799f98a536f4778ebad98abfc77c44fd1f1456539fc525b917"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -529,24 +529,12 @@
           "car"
         ],
         "author": "BlenderViz",
-        "description": "Compact car, own design",
-        "properties": [
-          {
-            "name": "dimensions",
-            "type": "IDP_ARRAY",
-            "value": [
-              4.35479736328125,
-              2.113497495651245,
-              1.4754014015197754
-            ],
-            "itemtype": "IDP_FLOAT"
-          }
-        ]
+        "description": "Compact car, own design"
       }
     },
     {
       "name": "Car Retro",
-      "id_type": "OBJECT",
+      "id_type": "COLLECTION",
       "files": [
         "vehicles/car_retro.blend"
       ],
@@ -554,8 +542,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "vehicles/car_retro_thumbnails/Object/car-retro.webp",
-        "hash": "SHA256:2121fe786d27a833cfc443c15bd9df6b13217fa628ccbb4b31908660d6e46e6a"
+        "url": "vehicles/car_retro_thumbnails/Collection/car-retro.webp",
+        "hash": "SHA256:273b4998d31d995d2d5bad7fd61ade5415fb7951c0ecff51cba2589a3820a013"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -563,24 +551,12 @@
           "car"
         ],
         "author": "BlenderViz",
-        "description": "Small retro hatchback, own design",
-        "properties": [
-          {
-            "name": "dimensions",
-            "type": "IDP_ARRAY",
-            "value": [
-              3.9264087677001953,
-              2.0134975910186768,
-              1.5064013004302979
-            ],
-            "itemtype": "IDP_FLOAT"
-          }
-        ]
+        "description": "Small retro hatchback, own design"
       }
     },
     {
       "name": "Car Sport",
-      "id_type": "OBJECT",
+      "id_type": "COLLECTION",
       "files": [
         "vehicles/car_sport_suv.blend"
       ],
@@ -588,8 +564,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "vehicles/car_sport_suv_thumbnails/Object/car-sport.webp",
-        "hash": "SHA256:e808155f83476d6dd51ed0c8c3a49c7efa9c8ed2a3ddb9ea9536ee3fa605ad7f"
+        "url": "vehicles/car_sport_suv_thumbnails/Collection/car-sport.webp",
+        "hash": "SHA256:322cc7ef1e8cfc57aca66ea18107f6a8449b85b46989feba326df5e29a1d7e80"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -598,19 +574,7 @@
           "suv"
         ],
         "author": "BlenderViz",
-        "description": "Sport SUV, own design",
-        "properties": [
-          {
-            "name": "dimensions",
-            "type": "IDP_ARRAY",
-            "value": [
-              4.690402507781982,
-              2.237497568130493,
-              1.6334115266799927
-            ],
-            "itemtype": "IDP_FLOAT"
-          }
-        ]
+        "description": "Sport SUV, own design"
       }
     },
     {
@@ -747,20 +711,20 @@
     },
     {
       "path": "vehicles/car_compact.blend",
-      "size_in_bytes": 12682469,
-      "hash": "SHA256:2e6aa95af6b26748c9b532e6cc44872d589249807512ee02c9a2d64c09f322d3",
+      "size_in_bytes": 12438717,
+      "hash": "SHA256:945c50f978227f0710af8e14f9d31d159de35a6b96dc7f6d6ce8a89134a54f27",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/car_retro.blend",
-      "size_in_bytes": 11567725,
-      "hash": "SHA256:d9f0b65da960415da5d51ecdd64e53163af13a0851213e0c2fb0f6e575e73448",
+      "size_in_bytes": 10989506,
+      "hash": "SHA256:ce43b26a7f83a6e8d8482d69ca25e092f0c6827c2e36dd7ac17d4dc921f827ee",
       "blender_version": "5.3.31"
     },
     {
       "path": "vehicles/car_sport_suv.blend",
-      "size_in_bytes": 15330637,
-      "hash": "SHA256:cc1d7de72fa94b1d7aa8a8d09ea2dbd3faea720c9b38ca89f7ba51a12ab0ea1a",
+      "size_in_bytes": 14914929,
+      "hash": "SHA256:915793db207ebd940a712b9e4626de67e9e28b85410ac62be816387090a9af0e",
       "blender_version": "5.3.31"
     },
     {

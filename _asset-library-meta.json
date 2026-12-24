@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:1988f88589f9f9b47030f9f6d4081501c4c28691f4544518b7f2efb54e7bace9"
+      "hash": "SHA256:1eae398e2df78192c0d018b21348562cc8612e1ff6f0d8f1a49a5a4d396c1d6b"
     }
   },
   "name": "BlenderViz Library",
