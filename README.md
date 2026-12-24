@@ -4,7 +4,7 @@ Models made for [BlenderViz](https://github.com/MirrorVisuals/BlenderViz): rigge
 
 ## Use it
 
-BlenderViz or Blender 5.3 and later: Preferences > Assets > add an online library with this address:
+BlenderViz or Blender 5.2 and later: Preferences > Assets > add an online library with this address:
 
     https://mirrorvisuals.github.io/blenderviz-assets/
 

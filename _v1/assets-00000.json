@@ -9,7 +9,7 @@
         "people/man_jacket.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/man_jacket_thumbnails/Collection/man-jacket.webp",
@@ -38,7 +38,7 @@
         "people/man_polo.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/man_polo_thumbnails/Collection/man-polo.webp",
@@ -67,7 +67,7 @@
         "people/man_shirt.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/man_shirt_thumbnails/Collection/man-shirt.webp",
@@ -96,7 +96,7 @@
         "people/man_suit.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/man_suit_thumbnails/Collection/man-suit.webp",
@@ -125,7 +125,7 @@
         "people/woman_dress.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/woman_dress_thumbnails/Collection/woman-dress.webp",
@@ -154,7 +154,7 @@
         "people/woman_jumper.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/woman_jumper_thumbnails/Collection/woman-jumper.webp",
@@ -183,7 +183,7 @@
         "people/woman_skirt.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/woman_skirt_thumbnails/Collection/woman-skirt.webp",
@@ -213,7 +213,7 @@
         "people/woman_suit.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "people/woman_suit_thumbnails/Collection/woman-suit.webp",
@@ -242,7 +242,7 @@
         "street/litter_bin.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/litter_bin_thumbnails/Object/litter-bin.webp",
@@ -276,7 +276,7 @@
         "street/platform_railing.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/platform_railing_thumbnails/Object/platform-railing.webp",
@@ -310,7 +310,7 @@
         "street/shelter_bus.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/shelter_bus_thumbnails/Object/bus-shelter.webp",
@@ -345,7 +345,7 @@
         "street/shelter_tram.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/shelter_tram_thumbnails/Object/tram-shelter.webp",
@@ -380,7 +380,7 @@
         "street/sign_bus_stop.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/sign_bus_stop_thumbnails/Object/bus-stop-sign.webp",
@@ -415,7 +415,7 @@
         "street/sign_tram_stop.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/sign_tram_stop_thumbnails/Object/tram-stop-sign.webp",
@@ -450,7 +450,7 @@
         "street/signal_kerb.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/signal_kerb_thumbnails/Object/traffic-light-kerb.webp",
@@ -485,7 +485,7 @@
         "street/signal_overhung.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/signal_overhung_thumbnails/Object/traffic-light-overhung.webp",
@@ -520,7 +520,7 @@
         "street/signal_pedestrian.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/signal_pedestrian_thumbnails/Object/pedestrian-light.webp",
@@ -555,7 +555,7 @@
         "street/street_lamp.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/street_lamp_thumbnails/Object/street-lamp.webp",
@@ -589,7 +589,7 @@
         "street/ticket_machine.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "street/ticket_machine_thumbnails/Object/ticket-machine.webp",
@@ -623,7 +623,7 @@
         "vehicles/boxy_suv.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/boxy_suv_thumbnails/Collection/boxy-suv.webp",
@@ -647,7 +647,7 @@
         "vehicles/city_bus.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/city_bus_thumbnails/Object/city-bus.webp",
@@ -681,7 +681,7 @@
         "vehicles/coupe_suv.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/coupe_suv_thumbnails/Collection/coupe-suv.webp",
@@ -705,7 +705,7 @@
         "vehicles/electric_retro_hatch.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/electric_retro_hatch_thumbnails/Collection/electric-retro-hatch.webp",
@@ -730,7 +730,7 @@
         "vehicles/fastback.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/fastback_thumbnails/Collection/electric-fastback.webp",
@@ -754,7 +754,7 @@
         "vehicles/ocean_suv.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/ocean_suv_thumbnails/Collection/ocean-suv.webp",
@@ -778,7 +778,7 @@
         "vehicles/saloon.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/saloon_thumbnails/Collection/electric-saloon.webp",
@@ -802,7 +802,7 @@
         "vehicles/small_electric_hatch.blend"
       ],
       "bl_versions": {
-        "min": "5.3"
+        "min": "5.2"
       },
       "thumbnail": {
         "url": "vehicles/small_electric_hatch_thumbnails/Collection/small-electric-hatch.webp",
