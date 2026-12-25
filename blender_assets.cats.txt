@@ -6,3 +6,5 @@ VERSION 1
 5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0003:Street/Traffic Lights:Street-Traffic Lights
 5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0004:Street/Stops:Street-Stops
 5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0005:Street/Lamps:Street-Lamps
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006:Plants/Trees:Plants-Trees
+5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007:Plants/Bushes and Grasses:Plants-Bushes and Grasses

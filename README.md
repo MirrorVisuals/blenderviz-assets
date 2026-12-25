@@ -1,6 +1,6 @@
 # BlenderViz Library
 
-Models made for [BlenderViz](https://github.com/MirrorVisuals/BlenderViz): rigged people, cars, a city bus, traffic lights and stops.
+Models made for [BlenderViz](https://github.com/MirrorVisuals/BlenderViz): rigged people, cars, a city bus, traffic lights and stops, trees and bushes.
 
 ## Use it
 
@@ -15,8 +15,11 @@ Then pick the library in the Asset Browser.
 - **People**: eight rigged people, four men and four women, with textured skin and clothes that fold with the pose. Walk, Stand, Sit and Ride are NLA tracks on the rig: turn on the one you want. The number `stride` on the rig is how far one walk cycle goes, in metres.
 - **Vehicles**: seven cars (saloon, fastback, two hatchbacks, three SUVs), a 12 m city bus and two bicycles. The cars are modelled by hand after present-day cars and carry no badges. Wheels and brakes are separate objects, so the BlenderViz traffic can roll and steer them.
 - **Street**: traffic lights (kerb, overhung, pedestrian), bus and tram shelters, stop signs, a ticket machine, a bin, a railing, a street lamp.
+- **Plants**: thirteen trees (two silver birches, Norway maple, English oak, lime, plane, olive, Japanese maple, cherry blossom, Italian cypress, stone pine, Scots pine, date palm) and eight bushes and grasses (box, red barberry, pink spirea, viburnum, oleander, pampas grass, fountain grass, sword fern), in real size. The large ones have up to 1.4 million triangles: place them as instances.
 
 The people are made with MakeHuman and MPFB; the body, skins, hair and clothes come from their CC0 assets.
+
+The plants are made with [TreeGen Studio](https://github.com/SamG-Coder/ProcThreeTree) by SamG-Coder and contributors, under the MIT licence: see `plants/LICENSE-TreeGen.txt`.
 
 ## Models by other people
 

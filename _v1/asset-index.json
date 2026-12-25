@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 292575786,
-  "asset_count": 29,
-  "file_count": 29,
+  "asset_size_bytes": 728762611,
+  "asset_count": 50,
+  "file_count": 50,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:371a2dd2bf258c88c21be77c2d97ac7163a3f1932af46479ddc51a1ba39ed058"
+      "hash": "SHA256:0f81c0a30d4849c1a568197e69b43ab9481065219a7c14b526de4e219e21efdd"
     }
   ],
   "catalogs": [
@@ -16,6 +16,20 @@
         "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0001"
       ],
       "simple_name": "People"
+    },
+    {
+      "path": "Plants/Bushes and Grasses",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007"
+      ],
+      "simple_name": "Plants-Bushes and Grasses"
+    },
+    {
+      "path": "Plants/Trees",
+      "uuids": [
+        "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006"
+      ],
+      "simple_name": "Plants-Trees"
     },
     {
       "path": "Street/Lamps",

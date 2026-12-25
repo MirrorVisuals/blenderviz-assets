@@ -1,6 +1,6 @@
 {
-  "asset_count": 29,
-  "file_count": 29,
+  "asset_count": 50,
+  "file_count": 50,
   "assets": [
     {
       "name": "Man Jacket",
@@ -233,6 +233,785 @@
         ],
         "author": "BlenderViz",
         "description": "Woman in a beige suit. Rigged, the clothes fold with the pose. Walk, Stand, Sit and Ride are on the rig as NLA tracks"
+      }
+    },
+    {
+      "name": "Box Bush",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/box_bush.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/box_bush_thumbnails/Object/box-bush.webp",
+        "hash": "SHA256:05cb19afd8fc6b13369945ce536e72b51debda9293859c73c8de737443cf60d0"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Box Bush, 1.1 m high, 553k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.0836966037750244,
+              1.0511592626571655,
+              1.1277955770492554
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cherry Blossom",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/cherry_blossom.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/cherry_blossom_thumbnails/Object/cherry-blossom.webp",
+        "hash": "SHA256:68ec888333161f8f24ba37f6729214395d4e06e24a6205a43345a47ceb589069"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Cherry Blossom, 7.8 m high, 1410k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              9.538721084594727,
+              10.00670051574707,
+              7.796754360198975
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Date Palm",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/date_palm.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/date_palm_thumbnails/Object/date-palm.webp",
+        "hash": "SHA256:3bff730ec07d5b4d92e1fef6f97ed484e074789d18a9b9e2e8b001f90f2238ab"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Date Palm, 11.2 m high, 71k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              12.071493148803711,
+              12.210525512695312,
+              11.1854248046875
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "English Oak",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/english_oak.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/english_oak_thumbnails/Object/english-oak.webp",
+        "hash": "SHA256:7c90f68d5fbb9369ad4eb9b814b0bb77194d850bf695eab3c27664d5616d575c"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "English Oak, 14.0 m high, 616k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              12.555222511291504,
+              12.632476806640625,
+              13.950850486755371
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fountain Grass",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/fountain_grass.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/fountain_grass_thumbnails/Object/fountain-grass.webp",
+        "hash": "SHA256:42da6688c76197aad3271f0d980dedc46ae70d7abb620bf95af2828e03e45fc0"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush",
+          "grass"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Fountain Grass, 1.0 m high, 107k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.1656564474105835,
+              1.1611608266830444,
+              0.9586523771286011
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Italian Cypress",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/italian_cypress.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/italian_cypress_thumbnails/Object/italian-cypress.webp",
+        "hash": "SHA256:2d530421b67a6407d52aabc9541e1be90e613bab038b630a3b93bbe87df70b17"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Italian Cypress, 15.1 m high, 538k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              2.865513563156128,
+              3.029171943664551,
+              15.052336692810059
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Japanese Maple",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/japanese_maple.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/japanese_maple_thumbnails/Object/japanese-maple.webp",
+        "hash": "SHA256:8482a1c1574ec7ac1231d00774b1e6f2ab243fb3a9c123c9891cfd20876606cb"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Japanese Maple, 4.5 m high, 417k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.777472496032715,
+              4.982949256896973,
+              4.542969703674316
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lime Tree",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/lime_tree.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/lime_tree_thumbnails/Object/lime-tree.webp",
+        "hash": "SHA256:790ee128a5f297c4c718ce8303807f17cb3836a70dcf6f6cde293662fbbb5282"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Lime Tree, 15.6 m high, 541k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              11.45652961730957,
+              13.48388671875,
+              15.569220542907715
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Norway Maple",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/norway_maple.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/norway_maple_thumbnails/Object/norway-maple.webp",
+        "hash": "SHA256:dbb6407215d57794c411425ebd7f09cf731dbfb3f60c8f543c0a58dd1fe8e84d"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Norway Maple, 13.7 m high, 402k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              14.448680877685547,
+              15.469107627868652,
+              13.667153358459473
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Oleander",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/oleander.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/oleander_thumbnails/Object/oleander.webp",
+        "hash": "SHA256:0fd9cf09641c0553c9514519b9bfc5d1fcdd5c14a65a2743bf96ea89f3f92ea1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Oleander, 3.3 m high, 222k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              3.027836799621582,
+              2.9707624912261963,
+              3.3431107997894287
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Olive Tree",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/olive_tree.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/olive_tree_thumbnails/Object/olive-tree.webp",
+        "hash": "SHA256:0093349b81cd1b4cf13190747c5ca0039ed269ef11e08cae25ad4083ea4da572"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Olive Tree, 5.5 m high, 383k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              6.427045822143555,
+              6.193530082702637,
+              5.545427322387695
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pampas Grass",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/pampas_grass.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/pampas_grass_thumbnails/Object/pampas-grass.webp",
+        "hash": "SHA256:81eee547ba2aa7daee22af94f63d44a854120d75312ac48e424d4b26be1bec53"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush",
+          "grass"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Pampas Grass, 2.7 m high, 52k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              3.05522084236145,
+              2.950667381286621,
+              2.746631383895874
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pink Spirea",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/pink_spirea.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/pink_spirea_thumbnails/Object/pink-spirea.webp",
+        "hash": "SHA256:a4ad34ffec98f2183d4d6ec849aae831047855b5d59a732d54b3dbad6cc0a0c1"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Pink Spirea, 1.1 m high, 384k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.3764679431915283,
+              1.327812671661377,
+              1.0790364742279053
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Plane Tree",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/plane_tree.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/plane_tree_thumbnails/Object/plane-tree.webp",
+        "hash": "SHA256:45c04544bfaeb6cf2c8f02afa897cfe5230b40987927eef877a9a00032794b02"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Plane Tree, 17.6 m high, 436k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              17.853580474853516,
+              19.380590438842773,
+              17.58124542236328
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Red Barberry",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/red_barberry.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/red_barberry_thumbnails/Object/red-barberry.webp",
+        "hash": "SHA256:1b700c2c35c4d389a4346374ce861ccf4fe3b0be685028264e6f27c2b262af73"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Red Barberry, 1.7 m high, 451k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.777876377105713,
+              2.0306897163391113,
+              1.7192885875701904
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Scots Pine",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/scots_pine.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/scots_pine_thumbnails/Object/scots-pine.webp",
+        "hash": "SHA256:b817e5c03367506098b0924d16550e2348e854de8e90089c85aa9f2b7e1860d4"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Scots Pine, 16.7 m high, 302k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              13.125383377075195,
+              13.691173553466797,
+              16.74427032470703
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Silver Birch",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/silver_birch.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/silver_birch_thumbnails/Object/silver-birch.webp",
+        "hash": "SHA256:36ddfd77a9b2aa465f1eb6c95eadee9d670d033332e2479ccbc5624ae5ba4750"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Silver Birch, 14.0 m high, 590k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              10.477035522460938,
+              9.739519119262695,
+              14.00404167175293
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Silver Birch Slim",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/silver_birch_slim.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/silver_birch_slim_thumbnails/Object/silver-birch-slim.webp",
+        "hash": "SHA256:31e8e6ba9fdb87cabcc40f84dfcb97614d8a6cc731402af604ecb43fa88ed9fc"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Silver Birch Slim, 14.0 m high, 189k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              6.641397476196289,
+              7.561590194702148,
+              14.019671440124512
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stone Pine",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/stone_pine.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/stone_pine_thumbnails/Object/stone-pine.webp",
+        "hash": "SHA256:c7a12a30c10d88f6b6e9c1695e53c1cd1caa3d668cfe23919538f3496465286b"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0006",
+        "tags": [
+          "plant",
+          "tree"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Stone Pine, 16.5 m high, 499k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              16.92807388305664,
+              17.292919158935547,
+              16.483320236206055
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword Fern",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/sword_fern.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/sword_fern_thumbnails/Object/sword-fern.webp",
+        "hash": "SHA256:ab111a7af1ba657857cea57af73c93d42483ce5bbf5e2b735cb39c8ae61a8aca"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Sword Fern, 0.8 m high, 110k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.6228241920471191,
+              1.728991150856018,
+              0.8341760039329529
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Viburnum",
+      "id_type": "OBJECT",
+      "files": [
+        "plants/viburnum.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "plants/viburnum_thumbnails/Object/viburnum.webp",
+        "hash": "SHA256:e6474cfcadb90df6279111c77455d69f737ae7eeb6457bdbf30588ae39fc168e"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0007",
+        "tags": [
+          "plant",
+          "bush"
+        ],
+        "author": "BlenderViz, made with TreeGen Studio",
+        "description": "Viburnum, 3.5 m high, 344k triangles. Leaves let light through",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 SamG-Coder and contributors",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              3.440800189971924,
+              3.6922407150268555,
+              3.47200345993042
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
       }
     },
     {
@@ -918,6 +1697,132 @@
       "path": "people/woman_suit.blend",
       "size_in_bytes": 19335789,
       "hash": "SHA256:6a04e60c1d1a3dc21a6f96b14f3c627cc4aade34f35f1cf959b9b6564b44274a",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/box_bush.blend",
+      "size_in_bytes": 28259636,
+      "hash": "SHA256:94bbbc539247ac5b2e240d127ebfd1f7f147dbb09249dc3b5c0df05f29c4db15",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/cherry_blossom.blend",
+      "size_in_bytes": 52789902,
+      "hash": "SHA256:025fb2ee5acfc9f311a95e50459b6850e4e43265636b84a0b1fa7aa20eaa5f00",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/date_palm.blend",
+      "size_in_bytes": 7645843,
+      "hash": "SHA256:b641ccfe493ebbad25dc792c953165b72dd5c48548941d90f81096be1a786187",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/english_oak.blend",
+      "size_in_bytes": 31354138,
+      "hash": "SHA256:d5714b34f64b7805066214f3836968bf506e59ddc568d65f756a22b644a38db9",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/fountain_grass.blend",
+      "size_in_bytes": 4908890,
+      "hash": "SHA256:c331588a8d43b6ff07ccb755ea32251b9e15a5ffa06ea69aaaacdd8a4bae5ad0",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/italian_cypress.blend",
+      "size_in_bytes": 25544553,
+      "hash": "SHA256:d7ed3d15b8819817db3aa2b2cd8802321af7bb059aa273ebecc6a3835015306c",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/japanese_maple.blend",
+      "size_in_bytes": 22001210,
+      "hash": "SHA256:13f44fc63c9c887df8af998e148903e182c7269e4374036574b7e7a6d476aa6b",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/lime_tree.blend",
+      "size_in_bytes": 28053418,
+      "hash": "SHA256:7e456be8a3256516a515e888ab694819eefb2f8580170eaae91f8972bde2ad1f",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/norway_maple.blend",
+      "size_in_bytes": 22331517,
+      "hash": "SHA256:b3ababeb49197dd5e3868e9f0fccb77ea5f60e6f5d41ff8206e576f2343b8843",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/oleander.blend",
+      "size_in_bytes": 12423767,
+      "hash": "SHA256:bcb6626cf0703eb0db1fb9ccfac486427a4a734786b4cb0f074eb804cb03835f",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/olive_tree.blend",
+      "size_in_bytes": 21100346,
+      "hash": "SHA256:a50a94f1266fb2f2b0c86687c29db39c9914be9b0b3e10f3cd068fa94f7b6b72",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/pampas_grass.blend",
+      "size_in_bytes": 3638773,
+      "hash": "SHA256:2873e73ad88b7ff8f4caeb167741e05eff472f6c1fb840bfd5023664fc875063",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/pink_spirea.blend",
+      "size_in_bytes": 19883400,
+      "hash": "SHA256:2ca2351b5baaafc9bdb89d7907032ef175a3340109d89423cc03889a9f5c3ad6",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/plane_tree.blend",
+      "size_in_bytes": 24633570,
+      "hash": "SHA256:2bb26e3eba662d680b933671cd3baf60e7f768182825b4e56616db966a65b01e",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/red_barberry.blend",
+      "size_in_bytes": 22679335,
+      "hash": "SHA256:51ec7cc239c2baa66f5e558d57a7e395915be24848fc2047d17b37c713612d26",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/scots_pine.blend",
+      "size_in_bytes": 16982320,
+      "hash": "SHA256:a11a46d53c92d600b06dbb578c3bdc00ce5a237c0dc9c05f155063ab7e9b6059",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/silver_birch.blend",
+      "size_in_bytes": 29794080,
+      "hash": "SHA256:cf5551e4c12bc0f751a33f993132e598ec9482ed6823fd3e2d3050cdeba7d8fa",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/silver_birch_slim.blend",
+      "size_in_bytes": 12533917,
+      "hash": "SHA256:0f82968c9d8aa53de671ef094f27238cdd46ced35137f9760ba4017cf49243c4",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/stone_pine.blend",
+      "size_in_bytes": 26383434,
+      "hash": "SHA256:a4f2331a58aa51598f4412cae9983aeccbe44cfdd37a7e9de188bafa2e449b30",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/sword_fern.blend",
+      "size_in_bytes": 4957656,
+      "hash": "SHA256:942000984a5060145ca6837543dac886ded5464128e2973757727fa1d4a5c59e",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "plants/viburnum.blend",
+      "size_in_bytes": 18287120,
+      "hash": "SHA256:a8fd23121a927240b3a80f4be48e8c7c34abd552b9fc94e838dd8d096d055c30",
       "blender_version": "5.3.31"
     },
     {
