@@ -1,6 +1,6 @@
 {
-  "asset_count": 50,
-  "file_count": 50,
+  "asset_count": 52,
+  "file_count": 52,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1602,6 +1602,31 @@
       }
     },
     {
+      "name": "Roadster",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/roadster.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/roadster_thumbnails/Collection/roadster.webp",
+        "hash": "SHA256:296cf46bda209defb9c9d89c1d0ce840fb94ba9a6243e1b42590d39a896600bc"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "roadster",
+          "soft top",
+          "sports car"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Electric Saloon",
       "id_type": "COLLECTION",
       "files": [
@@ -1644,6 +1669,30 @@
           "car",
           "electric",
           "hatchback"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
+      "name": "Sports Coupe",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/sports_coupe.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/sports_coupe_thumbnails/Collection/sports-coupe.webp",
+        "hash": "SHA256:fdb97b28649556fccd82921d683558ed02f501341198611c3178c143fe8670ca"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "coupe",
+          "sports car"
         ],
         "author": "BlenderViz",
         "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
@@ -1940,6 +1989,12 @@
       "blender_version": "5.3.31"
     },
     {
+      "path": "vehicles/roadster.blend",
+      "size_in_bytes": 13762912,
+      "hash": "SHA256:4fa6e6f6709c2c434b133e739e3dd06b353b5d68ec1506a5b6d8ea668c3f89dd",
+      "blender_version": "5.3.31"
+    },
+    {
       "path": "vehicles/saloon.blend",
       "size_in_bytes": 12779740,
       "hash": "SHA256:28299665427063c4eadcdd68bf2e08e0c6733b715e9c648809dbd8d7da08fa0d",
@@ -1949,6 +2004,12 @@
       "path": "vehicles/small_electric_hatch.blend",
       "size_in_bytes": 18530434,
       "hash": "SHA256:07834e7dad96f0aaa1ca8256428ba8a2efed1733e9ae6aed2234abb62f6a42c5",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/sports_coupe.blend",
+      "size_in_bytes": 16841100,
+      "hash": "SHA256:f92a01df3c1e0b786c14712da72cecb78df3255704e116c8cafdcbfd80aa5b77",
       "blender_version": "5.3.31"
     }
   ]
