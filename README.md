@@ -13,7 +13,7 @@ Then pick the library in the Asset Browser.
 ## What is in it
 
 - **People**: eight rigged people, four men and four women, with textured skin and clothes that fold with the pose. Walk, Stand, Sit and Ride are NLA tracks on the rig: turn on the one you want. The number `stride` on the rig is how far one walk cycle goes, in metres.
-- **Vehicles**: ten cars (saloon, fastback, three hatchbacks, three SUVs, roadster, sports coupe), a 12 m city bus and two bicycles. The cars are modelled by hand after real cars and carry no badges. Wheels and brakes are separate objects, so the BlenderViz traffic can roll and steer them.
+- **Vehicles**: eleven cars (saloon, fastback, three hatchbacks, three SUVs, pickup, roadster, sports coupe), a 12 m city bus and two bicycles. The cars are modelled by hand after real cars and carry no badges. Wheels and brakes are separate objects, so the BlenderViz traffic can roll and steer them.
 - **Street**: traffic lights (kerb, overhung, pedestrian), bus and tram shelters, stop signs, a ticket machine, a bin, a railing, a street lamp.
 - **Plants**: thirteen trees (two silver birches, Norway maple, English oak, lime, plane, olive, Japanese maple, cherry blossom, Italian cypress, stone pine, Scots pine, date palm) and eight bushes and grasses (box, red barberry, pink spirea, viburnum, oleander, pampas grass, fountain grass, sword fern), in real size. The large ones have up to 1.4 million triangles: place them as instances.
 

@@ -1,6 +1,6 @@
 {
-  "asset_count": 53,
-  "file_count": 53,
+  "asset_count": 54,
+  "file_count": 54,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1626,6 +1626,31 @@
       }
     },
     {
+      "name": "Pickup",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/pickup.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/pickup_thumbnails/Collection/pickup.webp",
+        "hash": "SHA256:61bfd772ef4c489f5c7ee56422dfe0f9f589b42252758007a046ccd5d31c4180"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "pickup",
+          "truck",
+          "four doors"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Roadster",
       "id_type": "COLLECTION",
       "files": [
@@ -2016,6 +2041,12 @@
       "path": "vehicles/old_bicycle.blend",
       "size_in_bytes": 1716639,
       "hash": "SHA256:98701455945b5121f3a59299ec5b5328e7fe1dc28c32253f636302a8032a59fb",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/pickup.blend",
+      "size_in_bytes": 26688220,
+      "hash": "SHA256:3a82c2b34d0b22051b4dd175b72b30016ee7578f2b4d03883549a591caf0e12a",
       "blender_version": "5.3.31"
     },
     {
