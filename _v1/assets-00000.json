@@ -1,6 +1,6 @@
 {
-  "asset_count": 54,
-  "file_count": 54,
+  "asset_count": 55,
+  "file_count": 55,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1576,6 +1576,30 @@
       }
     },
     {
+      "name": "Micro City Car",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/micro_city_car.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/micro_city_car_thumbnails/Collection/micro-city-car.webp",
+        "hash": "SHA256:222c813b9bb938a2fadfa8de9d05c3204008e7b3ffa1eb8dafaad863da92460c"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "small",
+          "two seats"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Ocean SUV",
       "id_type": "COLLECTION",
       "files": [
@@ -2029,6 +2053,12 @@
       "path": "vehicles/fastback.blend",
       "size_in_bytes": 15935525,
       "hash": "SHA256:c46af43871aa9a2be47c73dac7beff6e848d40ed5ca6d640e4d4cd5457c09d3e",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/micro_city_car.blend",
+      "size_in_bytes": 22085429,
+      "hash": "SHA256:a6ef115e58293cb3bce0d035c9e6e7941ed2446e74d03fb7f9de4c2e76958d84",
       "blender_version": "5.3.31"
     },
     {
