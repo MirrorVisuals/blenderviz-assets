@@ -1,6 +1,6 @@
 {
-  "asset_count": 55,
-  "file_count": 55,
+  "asset_count": 56,
+  "file_count": 56,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1675,6 +1675,30 @@
       }
     },
     {
+      "name": "Rear Engine Coupe",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/rear_engine_coupe.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/rear_engine_coupe_thumbnails/Collection/rear-engine-coupe.webp",
+        "hash": "SHA256:1f3ff4fd11a1b72ed5aa72ea0bc4e27cecdc2ec92ef2aca2d0e000e510a21a49"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "coupe",
+          "sports car"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Roadster",
       "id_type": "COLLECTION",
       "files": [
@@ -2077,6 +2101,12 @@
       "path": "vehicles/pickup.blend",
       "size_in_bytes": 26688220,
       "hash": "SHA256:3a82c2b34d0b22051b4dd175b72b30016ee7578f2b4d03883549a591caf0e12a",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/rear_engine_coupe.blend",
+      "size_in_bytes": 24822444,
+      "hash": "SHA256:5315a821d712ab52cb509d5029cc349256f68cfdc1f705373ecb7ed9f4c7798b",
       "blender_version": "5.3.31"
     },
     {
