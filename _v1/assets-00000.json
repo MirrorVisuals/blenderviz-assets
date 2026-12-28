@@ -1,6 +1,6 @@
 {
-  "asset_count": 52,
-  "file_count": 52,
+  "asset_count": 53,
+  "file_count": 53,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1528,6 +1528,30 @@
       }
     },
     {
+      "name": "Family Hatch",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/family_hatch.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/family_hatch_thumbnails/Collection/family-hatch.webp",
+        "hash": "SHA256:3b6cbc73cbc6290d856ebd0f126f3e3cac015fe9a40006916884d6f450440f68"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "hatchback",
+          "five doors"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Electric Fastback",
       "id_type": "COLLECTION",
       "files": [
@@ -1968,6 +1992,12 @@
       "path": "vehicles/electric_retro_hatch.blend",
       "size_in_bytes": 13364744,
       "hash": "SHA256:09592291d0683ffd326d634a84e321524a32b1e4313661de8a4f4911352b70be",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/family_hatch.blend",
+      "size_in_bytes": 19402894,
+      "hash": "SHA256:a10c3281aa33f517bd7433b92cf6c36f75d576279954204e53bb1eb976e1ebcc",
       "blender_version": "5.3.31"
     },
     {
