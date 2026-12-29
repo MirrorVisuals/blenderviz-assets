@@ -1,6 +1,6 @@
 {
-  "asset_count": 56,
-  "file_count": 56,
+  "asset_count": 57,
+  "file_count": 57,
   "assets": [
     {
       "name": "Man Jacket",
@@ -1503,6 +1503,30 @@
       }
     },
     {
+      "name": "Delivery Van",
+      "id_type": "COLLECTION",
+      "files": [
+        "vehicles/delivery_van.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "vehicles/delivery_van_thumbnails/Collection/delivery-van.webp",
+        "hash": "SHA256:a0b22d547de6042addbd215113470b53cdc4ab2568733b791208e42aadc4454a"
+      },
+      "meta": {
+        "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
+        "tags": [
+          "car",
+          "van",
+          "delivery"
+        ],
+        "author": "BlenderViz",
+        "description": "Modelled by hand after a present-day car. No badges. Wheels and brakes are separate objects"
+      }
+    },
+    {
       "name": "Electric Retro Hatch",
       "id_type": "COLLECTION",
       "files": [
@@ -2059,6 +2083,12 @@
       "path": "vehicles/coupe_suv.blend",
       "size_in_bytes": 14446937,
       "hash": "SHA256:c993941a8fcb17d395cb230c8565f425ced76933fe02ae747e190a396e5aacc2",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "vehicles/delivery_van.blend",
+      "size_in_bytes": 38683664,
+      "hash": "SHA256:c588e1f9a614c0f317b574b8c7bb16c4a219f788341c3c121377de692e7d8eb5",
       "blender_version": "5.3.31"
     },
     {
