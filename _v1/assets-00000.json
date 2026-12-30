@@ -1806,7 +1806,7 @@
       },
       "thumbnail": {
         "url": "vehicles/sports_coupe_thumbnails/Collection/sports-coupe.webp",
-        "hash": "SHA256:fdb97b28649556fccd82921d683558ed02f501341198611c3178c143fe8670ca"
+        "hash": "SHA256:3240e8004a2eca3b8dbff2aac968738305503ad303939611a5b16f313339804e"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -2159,8 +2159,8 @@
     },
     {
       "path": "vehicles/sports_coupe.blend",
-      "size_in_bytes": 16841100,
-      "hash": "SHA256:f92a01df3c1e0b786c14712da72cecb78df3255704e116c8cafdcbfd80aa5b77",
+      "size_in_bytes": 79704366,
+      "hash": "SHA256:1fe9489a9c58abb1444f5eb024eb6e936182a6b0b3f4b350923716ace98eac90",
       "blender_version": "5.3.31"
     }
   ]
