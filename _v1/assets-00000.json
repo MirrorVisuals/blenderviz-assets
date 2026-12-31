@@ -1709,7 +1709,7 @@
       },
       "thumbnail": {
         "url": "vehicles/rear_engine_coupe_thumbnails/Collection/rear-engine-coupe.webp",
-        "hash": "SHA256:1f3ff4fd11a1b72ed5aa72ea0bc4e27cecdc2ec92ef2aca2d0e000e510a21a49"
+        "hash": "SHA256:651e2315724fc71e045ba12bd3e32394ce30d92d71a7d11279a3fdd285921651"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -2135,8 +2135,8 @@
     },
     {
       "path": "vehicles/rear_engine_coupe.blend",
-      "size_in_bytes": 24822444,
-      "hash": "SHA256:5315a821d712ab52cb509d5029cc349256f68cfdc1f705373ecb7ed9f4c7798b",
+      "size_in_bytes": 61989274,
+      "hash": "SHA256:b3199e9951236dd4fc4c51b401fb615394a5795734efaadcc56498e1f7991fe7",
       "blender_version": "5.3.31"
     },
     {
