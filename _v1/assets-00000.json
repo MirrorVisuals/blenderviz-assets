@@ -1406,7 +1406,7 @@
       },
       "thumbnail": {
         "url": "vehicles/boxy_suv_thumbnails/Collection/boxy-suv.webp",
-        "hash": "SHA256:494e02bf9c0385dafdcbce3ea7800290fb4aeddc161214292e7b6b9e63077baf"
+        "hash": "SHA256:426379be1a844b8f70e3e0ab0ca24f3a3a880bcdf4965e30d5b93141309267cf"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -1877,8 +1877,8 @@
     },
     {
       "path": "plants/cherry_blossom.blend",
-      "size_in_bytes": 52789902,
-      "hash": "SHA256:025fb2ee5acfc9f311a95e50459b6850e4e43265636b84a0b1fa7aa20eaa5f00",
+      "size_in_bytes": 38619624,
+      "hash": "SHA256:64f3c8ea79e233e094a1941d83d2b23517f3e36717cf0d82136c99938d528707",
       "blender_version": "5.3.31"
     },
     {
@@ -2063,8 +2063,8 @@
     },
     {
       "path": "vehicles/boxy_suv.blend",
-      "size_in_bytes": 14554200,
-      "hash": "SHA256:d3367c7fd76db12b97241d3d611a013d7ed532f2b19d3b1635f079b5c91086a8",
+      "size_in_bytes": 52372826,
+      "hash": "SHA256:4bd74d7241d30ed429678fa59d1cbc6aba188537ae30aa144b3def72aaba1508",
       "blender_version": "5.3.31"
     },
     {
@@ -2087,8 +2087,8 @@
     },
     {
       "path": "vehicles/delivery_van.blend",
-      "size_in_bytes": 38686392,
-      "hash": "SHA256:eafe2fc27334c9fc66884db8a94622bcf3fd50d6d4241d9e44f5261423b79807",
+      "size_in_bytes": 25796562,
+      "hash": "SHA256:8810bfbf4d594b7fb3c0bba6a1ffbefec805c1d7ad661012ac01a2c51a94223b",
       "blender_version": "5.3.31"
     },
     {
@@ -2135,8 +2135,8 @@
     },
     {
       "path": "vehicles/rear_engine_coupe.blend",
-      "size_in_bytes": 61989274,
-      "hash": "SHA256:b3199e9951236dd4fc4c51b401fb615394a5795734efaadcc56498e1f7991fe7",
+      "size_in_bytes": 44100089,
+      "hash": "SHA256:e8da3d9a3e596ec74de52a1da154092b6757f3c1c8ce91425aa7ab27143b9fe3",
       "blender_version": "5.3.31"
     },
     {
