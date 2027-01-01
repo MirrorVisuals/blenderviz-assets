@@ -1758,7 +1758,7 @@
       },
       "thumbnail": {
         "url": "vehicles/saloon_thumbnails/Collection/electric-saloon.webp",
-        "hash": "SHA256:184c8acf9150736fc5745d396ddc5fa8dafb30b7b87f97882b519a3a37608880"
+        "hash": "SHA256:4ec854f1f2bd4a2302f6796a964be8259c2a97a6ace370e0257d3c2948887cf5"
       },
       "meta": {
         "catalog_id": "5b0c1f0e-7f0e-4a5b-9d0e-3a6a4d1c0002",
@@ -2147,8 +2147,8 @@
     },
     {
       "path": "vehicles/saloon.blend",
-      "size_in_bytes": 12781012,
-      "hash": "SHA256:dded134138bdf8d27f5aea5562e735dae5788af9697b695ae51d76b9d5715899",
+      "size_in_bytes": 37981721,
+      "hash": "SHA256:1c72a789bc313e34916d6a1382deff374df719ab7417462ee3097c458a04d85a",
       "blender_version": "5.3.31"
     },
     {
@@ -2159,8 +2159,8 @@
     },
     {
       "path": "vehicles/sports_coupe.blend",
-      "size_in_bytes": 79707538,
-      "hash": "SHA256:0181d789b9817633d9e26b7450bd8d1ae175fa8d9a751677c45c06f7cdf94076",
+      "size_in_bytes": 60773106,
+      "hash": "SHA256:3e7a3d6cd22736a45396416bc488b77477fd338392a7e1623ea5d3896109be08",
       "blender_version": "5.3.31"
     }
   ]
